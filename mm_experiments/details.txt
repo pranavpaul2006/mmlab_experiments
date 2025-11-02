@@ -1,0 +1,92 @@
+LDA     00
+LDX     04
+LDL     08
+STA     0C
+STX     10
+STL     14
+ADD     18
+SUB     1C
+MUL     20
+DIV     24
+COMP    28
+TIX     2C
+JEQ     30
+JGT     34
+JLT     38
+J       3C
+AND     40
+OR      44
+JSUB    48
+RSUB    4C
+LDCH    50
+STCH    54
+ADDF    58
+SUBF    5C
+MULF    60
+DIVF    64
+LDB     68
+LDS     6C
+LDF     70
+LDT     74
+STB     78
+STS     7C
+STF     80
+STT     84
+COMPF   88
+JESUB   8C
+CLEAR   B4
+TIXR    B8
+
+
+
+
+TESTPGM  START   1000
+FIRST    LDA     VALUE
+~        ADD     FIVE
+~        STA     RESULT
+~        LDA     ALPHA
+~        MUL     TWO
+~        STA     FINAL
+~        COMP    LIMIT
+~        JLT     FIRST
+~        JEQ     NEXT
+NEXT     SUB     ONE
+~        STA     TEMP
+~        JGT     FIRST
+ALPHA    WORD    2
+VALUE    WORD    10
+FIVE     WORD    5
+TWO      WORD    2
+ONE      WORD    1
+LIMIT    WORD    20
+RESULT   RESW    1
+FINAL    RESW    1
+TEMP     RESB    5
+~        END     FIRST
+
+
+
+
+1000    TESTPGM START   1000
+1000    FIRST   LDA     VALUE
+1003    ~       ADD     FIVE
+1006    ~       STA     RESULT
+1009    ~       LDA     ALPHA
+100c    ~       MUL     TWO
+100f    ~       STA     FINAL
+1012    ~       COMP    LIMIT
+1015    ~       JLT     FIRST
+1018    ~       JEQ     NEXT
+101b    NEXT    SUB     ONE
+101e    ~       STA     TEMP
+1021    ~       JGT     FIRST
+1024    ALPHA   WORD    2
+1027    VALUE   WORD    10
+102a    FIVE    WORD    5
+102d    TWO     WORD    2
+1030    ONE     WORD    1
+1033    LIMIT   WORD    20
+1036    RESULT  RESW    1
+1039    FINAL   RESW    1
+103c    TEMP    RESB    5
+1041    ~       END     FIRST

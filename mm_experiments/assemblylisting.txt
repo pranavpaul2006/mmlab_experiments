@@ -1,0 +1,8 @@
+~     	COPY  	START 	1000  	~         
+1000  	FIRST 	LDA   	ALPHA 	001009    
+1003  	~     	ADD   	ONE   	18100c    
+1006  	~     	STA   	BETA  	0C100f    
+1009  	ALPHA 	WORD  	5     	000005
+100c  	ONE   	WORD  	1     	000001
+100f  	BETA  	RESW  	1     
+~     	~     	END   	FIRST 
